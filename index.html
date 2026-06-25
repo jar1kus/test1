@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Glow Beauty</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="header" id="header">
+    <div class="container">
+      <div class="header__row">
+        <a href="#" class="logo">✦ Glow Beauty</a>
+        <nav class="nav" id="nav">
+          <a href="#hero" class="nav__link active">Головна</a>
+          <a href="#catalog" class="nav__link">Каталог</a>
+          <a href="#about" class="nav__link">Про нас</a>
+          <a href="#contact" class="nav__link">Контакти</a>
+        </nav>
+        <div class="header__actions">
+          <button class="icon-btn" id="cartBtn" aria-label="Кошик">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+            <span class="badge" id="cartCount">0</span>
+          </button>
+          <button class="icon-btn menu-btn" id="menuBtn" aria-label="Меню">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+          </button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero" id="hero">
+    <div class="hero__bg"></div>
+    <div class="container">
+      <div class="hero__content">
+        <div class="hero__badge">Нова колекція '26</div>
+        <h1 class="hero__title">Сяйво в кожному<br/>штриху</h1>
+        <p class="hero__text">Професійна декоративна косметика преміум-класу. Створена, щоб підкреслювати твою унікальність.</p>
+        <div class="hero__actions">
+          <a href="#catalog" class="btn btn--primary">До каталогу</a>
+          <a href="#about" class="btn btn--ghost">Дізнатись більше</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Catalog -->
+  <section class="catalog section" id="catalog">
+    <div class="container">
+      <div class="section__head">
+        <span class="section__label">Каталог</span>
+        <h2 class="section__title">Обери своє</h2>
+        <p class="section__desc">Понад 50 відтінків для твого настрою</p>
+      </div>
+
+      <div class="filters" id="filters">
+        <button class="filter-btn active" data-filter="all">Усі</button>
+        <button class="filter-btn" data-filter="Обличчя">Обличчя</button>
+        <button class="filter-btn" data-filter="Очі">Очі</button>
+        <button class="filter-btn" data-filter="Губи">Губи</button>
+        <button class="filter-btn" data-filter="Рум'яна">Рум'яна</button>
+      </div>
+
+      <div class="grid" id="grid"></div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section class="about section" id="about">
+    <div class="container">
+      <div class="about__grid">
+        <div class="about__visual">
+          <div class="about__card about__card--1">💄</div>
+          <div class="about__card about__card--2">🌸</div>
+          <div class="about__card about__card--3">✨</div>
+        </div>
+        <div class="about__content">
+          <span class="section__label">Про бренд</span>
+          <h2 class="section__title">Краса без компромісів</h2>
+          <p class="about__text">Glow Beauty — це український бренд декоративної косметики, що поєднує люксову якість із доступною ціною. Ми віримо, що макіяж — це не маскування, а мистецтво підкреслювати індивідуальність.</p>
+          <div class="about__stats">
+            <div class="stat"><span class="stat__num" data-target="50">0</span><span class="stat__label">відтінків</span></div>
+            <div class="stat"><span class="stat__num" data-target="25">0</span><span class="stat__label">тис. клієнток</span></div>
+            <div class="stat"><span class="stat__num" data-target="100">0</span><span class="stat__label">% якість</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section class="contact section" id="contact">
+    <div class="container">
+      <div class="section__head">
+        <span class="section__label">Зв'язок</span>
+        <h2 class="section__title">Напиши нам</h2>
+        <p class="section__desc">Відповімо протягом години</p>
+      </div>
+      <div class="contact__grid">
+        <form class="form" id="contactForm">
+          <div class="form__row">
+            <input type="text" placeholder="Ім'я" required />
+            <input type="email" placeholder="Email" required />
+          </div>
+          <textarea placeholder="Твоє повідомлення..." rows="4" required></textarea>
+          <button type="submit" class="btn btn--primary">Надіслати →</button>
+        </form>
+        <div class="contact__info">
+          <div class="contact__item"><span>📍</span><div><strong>Адреса</strong><p>Київ, вул. Хрещатик, 25</p></div></div>
+          <div class="contact__item"><span>📞</span><div><strong>Телефон</strong><p>+380 (44) 123-45-67</p></div></div>
+          <div class="contact__item"><span>✉️</span><div><strong>Email</strong><p>hello@glowbeauty.ua</p></div></div>
+          <div class="contact__item"><span>🕐</span><div><strong>Графік</strong><p>Пн–Сб: 10:00–20:00</p></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <a href="#" class="logo">✦ Glow Beauty</a>
+          <p>Твій щоденний ритуал краси. З любов'ю з України.</p>
+        </div>
+        <div class="footer__col">
+          <h4>Інформація</h4>
+          <a href="#">Про нас</a>
+          <a href="#">Доставка</a>
+          <a href="#">Оплата</a>
+          <a href="#">Повернення</a>
+        </div>
+        <div class="footer__col">
+          <h4>Соцмережі</h4>
+          <a href="#">Instagram</a>
+          <a href="#">Facebook</a>
+          <a href="#">TikTok</a>
+          <a href="#">Telegram</a>
+        </div>
+      </div>
+      <div class="footer__bottom">© 2026 Glow Beauty. Усі права захищені.</div>
+    </div>
+  </footer>
+
+  <!-- Cart Sidebar -->
+  <div class="sidebar-overlay" id="sidebarOverlay"></div>
+  <aside class="sidebar" id="sidebar">
+    <div class="sidebar__head">
+      <h3>Кошик</h3>
+      <button class="icon-btn" id="sidebarClose" aria-label="Закрити">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      </button>
+    </div>
+    <div class="sidebar__body" id="sidebarBody">
+      <div class="sidebar__empty">
+        <span class="sidebar__empty-icon">🛒</span>
+        <p>Кошик порожній</p>
+      </div>
+    </div>
+    <div class="sidebar__foot" id="sidebarFoot">
+      <div class="sidebar__total">
+        <span>Разом</span>
+        <strong id="sidebarTotal">0 грн</strong>
+      </div>
+      <button class="btn btn--primary" id="checkoutBtn">Оформити замовлення</button>
+    </div>
+  </aside>
+
+  <!-- Product Modal -->
+  <div class="modal-overlay" id="modalOverlay"></div>
+  <div class="modal" id="modal">
+    <button class="modal__close" id="modalClose">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+    </button>
+    <div class="modal__body" id="modalBody"></div>
+  </div>
+
+  <!-- Toast -->
+  <div class="toast" id="toast"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
